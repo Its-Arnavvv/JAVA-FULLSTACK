@@ -16,7 +16,7 @@ class Derived extends Base {
 	}
 	public static void main (String []Args) {
 		Base obj1 = new Derived();
-		obj1.Gun();
+		obj1.Gun();// Comment added
 		Base.Gun();
 		Derived.Gun();
 	}
